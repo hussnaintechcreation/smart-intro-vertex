@@ -1,0 +1,8 @@
+{
+  "name": "HTC Smart Interview AI",
+  "description": "A futuristic, AI-powered interview platform designed to streamline the hiring process with intelligent analysis, real-time transcription, and a premium user experience. Powered by HUSSNAIN TECH VERTEX PVT LTD.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
